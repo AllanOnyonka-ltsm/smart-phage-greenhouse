@@ -1,0 +1,18 @@
+Phase,Component,Quantity,Unit price USD,Line total USD,Supplier,Product URL,Note
+"Monitoring","ESP32 Feather V2 with headers","1","20.95","20.95","Adafruit","https://www.adafruit.com/product/5900",""
+"Monitoring","USB-A to USB-C cable","1","2.95","2.95","Adafruit","https://www.adafruit.com/product/4472",""
+"Monitoring","Breadboard and jumper kit","1","9.95","9.95","Adafruit","https://www.adafruit.com/product/3314",""
+"Monitoring","300 mm STEMMA QT/Qwiic cable","3","1.25","3.75","Adafruit","https://www.adafruit.com/product/4210","Select 300 mm"
+"Monitoring","Capacitive soil moisture sensor","1","9.95","9.95","SparkFun","https://www.sparkfun.com/sparkfun-qwiic-soil-moisture-sensor-capacitive.html",""
+"Monitoring","SHT31-D air temperature and humidity","1","13.95","13.95","Adafruit","https://www.adafruit.com/product/2857",""
+"Monitoring","BH1750 light sensor","1","4.50","4.50","Adafruit","https://www.adafruit.com/product/4681",""
+"Monitoring addition","Waterproof DS18B20 soil temperature probe","1","9.95","9.95","Adafruit","https://www.adafruit.com/product/381","Out of stock when checked Nov 28 2026"
+"Optional pH","10k ohm resistor pack","1","0.75","0.75","Adafruit","https://www.adafruit.com/product/2784","Out of stock when checked Nov 28 2026"
+"Optional pH","Gravity spear-tip pH kit SEN0249","1","99.00","99.00","DFRobot","https://www.dfrobot.com/product-1668.html","Availability unconfirmed"
+"Optional pH","pH calibration buffers","1","7.59","7.59","Amazon","https://www.amazon.com/s?k=pH+calibration+buffer+solution+4.01+7.00+packets","Historical estimate; re-quote"
+"Optional irrigation","STEMMA non-latching relay","1","6.95","6.95","Adafruit","https://www.adafruit.com/product/4409",""
+"Optional irrigation","Relay cable","1","1.25","1.25","Adafruit","https://www.adafruit.com/product/3894",""
+"Optional irrigation","5.25V pump supply","1","8.25","8.25","Adafruit","https://www.adafruit.com/product/1995","Check pump voltage"
+"Optional irrigation","Micro-USB breakout","1","1.95","1.95","Adafruit","https://www.adafruit.com/product/1833","Header soldering required"
+"Optional irrigation","5–6V peristaltic pump","1","24.95","24.95","Adafruit","https://www.adafruit.com/product/3910","Check motor suppression"
+SUMMARY,Total,,,226.64,,,Before tax and shipping
