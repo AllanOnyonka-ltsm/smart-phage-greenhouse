@@ -60,3 +60,8 @@ With lab and mentor approval, compare soil held near **pH 6.0** with soil experi
 These are milestones, not completed work or committed dates. Forge funding is not guaranteed.
 
 [Devlog 01](docs/devlog-01.md) · [Concept illustration](cover.png), not a photo of a completed build.
+
+## License
+
+Licensed under the Apache License, Version 2.0 (see [LICENSE](LICENSE)).
+
